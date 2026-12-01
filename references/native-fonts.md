@@ -50,7 +50,7 @@ SF Pro carries optional stylistic sets, listed by CoreText on macOS 26.7.1: Stra
 #### SF Pro Hyperlegible Build
 
 - **Source:** `/Library/Fonts/SF-Pro.ttf` and `SF-Pro-Italic.ttf` (variable fonts from Apple's SF Pro download).
-- **Script:** [freeze-sf-features.py](file:///Users/mizuneko/dev/reference-material/sf-hyperlegible/freeze-sf-features.py), run as `python3 -I freeze-sf-features.py <src.ttf> <dst.ttf>`.
+- **Script:** [freeze-sf-features.py](file:///Users/mizuneko/dev/reference-material/design/fonts/sf-hyperlegible/freeze-sf-features.py), run as `python3 -I freeze-sf-features.py <src.ttf> <dst.ttf>`.
 - **Mechanism:** the `ss06` and `ss07` single-substitution lookups are applied to the `cmap`, so the alternates become the default glyphs. Family and PostScript names (name IDs 1, 3, 4, 6, 16, 18, 21, 25) become `SF Pro Hyperlegible` / `SFProHyperlegible`.
 - **Named instances:** their PostScript name IDs are cleared, since renamed instance names stop Chrome from loading the font and unrenamed ones would clash with SF Pro.
 - **Upkeep:** rebuild after a macOS or SF Pro update replaces the source files.
